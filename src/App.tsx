@@ -178,6 +178,9 @@ export default function App() {
           </div>
 
           <button
+            type="button"
+            aria-label={muted ? "Activer le son" : "Couper le son"}
+            aria-pressed={!muted}
             onClick={toggleMute}
             style={{
               background: 'rgba(80,120,255,0.18)',
@@ -194,6 +197,8 @@ export default function App() {
           </button>
 
           <button
+            type="button"
+            aria-label="Passer en plein écran"
             onClick={toggleFullscreen}
             style={{
               background: 'rgba(80,120,255,0.18)',
