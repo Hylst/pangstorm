@@ -1,7 +1,7 @@
 # Pang Genèse ⚡
 
 Réinterprétation moderne du classique *Pang* (Ocean, Atari ST).  
-Orbes rebondissantes, grappin, combos, 100 niveaux, synthwave néon.
+Orbes rebondissantes, grappin, combos, 100 niveaux, synthwave rétro.
 
 **[Jouer en ligne](https://games.hylst.fr/pang_genesis/)**
 

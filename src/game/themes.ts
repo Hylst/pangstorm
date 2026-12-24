@@ -32,13 +32,13 @@ const THEMES: LevelTheme[] = [
   { name: 'CONCENTRATION',     bgIndex: -1, ballColors: PA, fallbackTop: '#0a0310', fallbackBottom: '#150818', accent: 'rgba(200,80,255,0.45)', floorGlow: '#cc66ff',   hudColor: '#e8c0ff', description: 'Reste focus, chaque tir compte.' },
   { name: 'ZÉNITH',            bgIndex: -1, ballColors: PE, fallbackTop: '#01030a', fallbackBottom: '#04081a', accent: 'rgba(255,200,0,0.45)', floorGlow: '#ffcc00',   hudColor: '#ffe8c0', description: 'Le sommet de l\'échauffement.' },
 
-  // ─── Bloc 1 : niveaux 7-12, bgIndex 0 (Cité Néon) ───
-  { name: 'CITÉ NÉON — L\'Aube',        bgIndex: 0, ballColors: PA, fallbackTop: '#03040f', fallbackBottom: '#080c22', accent: 'rgba(80,160,255,0.40)', floorGlow: '#4488ff',   hudColor: '#c0d8ff', description: 'Les néons s\'éteignent doucement.' },
-  { name: 'CITÉ NÉON — Le Midi',        bgIndex: 0, ballColors: PB, fallbackTop: '#03040f', fallbackBottom: '#080c22', accent: 'rgba(255,100,40,0.45)', floorGlow: '#ff6600',   hudColor: '#ffd0c0', description: 'La ville vibre en pleine lumière.' },
-  { name: 'CITÉ NÉON — Le Crépuscule',  bgIndex: 0, ballColors: PC, fallbackTop: '#03040f', fallbackBottom: '#080c22', accent: 'rgba(40,255,100,0.50)', floorGlow: '#39ff14',   hudColor: '#c0ffd8', description: 'Les ombres s\'allongent sur les vitres.' },
-  { name: 'CITÉ NÉON — La Nuit',        bgIndex: 0, ballColors: PD, fallbackTop: '#03040f', fallbackBottom: '#080c22', accent: 'rgba(0,200,255,0.55)', floorGlow: '#00ccff',   hudColor: '#c0e8ff', description: 'Les enseignes clignotent dans le noir.' },
-  { name: 'CITÉ NÉON — L\'Orage',       bgIndex: 0, ballColors: PE, fallbackTop: '#03040f', fallbackBottom: '#080c22', accent: 'rgba(200,80,255,0.55)', floorGlow: '#cc66ff',   hudColor: '#e8c0ff', description: 'La pluie frappe les pavés humides.' },
-  { name: 'CITÉ NÉON — La Fête',        bgIndex: 0, ballColors: PF, fallbackTop: '#03040f', fallbackBottom: '#080c22', accent: 'rgba(255,200,0,0.60)', floorGlow: '#ffcc00',   hudColor: '#ffe8c0', description: 'Les lasers percent la brume.' },
+  // ─── Bloc 1 : niveaux 7-12, bgIndex 0 (Cité Bleue) ───
+  { name: 'CITÉ BLEUE — L\'Aube',        bgIndex: 0, ballColors: PA, fallbackTop: '#03040f', fallbackBottom: '#080c22', accent: 'rgba(80,160,255,0.40)', floorGlow: '#4488ff',   hudColor: '#c0d8ff', description: 'Les enseignes s\'éteignent doucement.' },
+  { name: 'CITÉ BLEUE — Le Midi',        bgIndex: 0, ballColors: PB, fallbackTop: '#03040f', fallbackBottom: '#080c22', accent: 'rgba(255,100,40,0.45)', floorGlow: '#ff6600',   hudColor: '#ffd0c0', description: 'La ville vibre en pleine lumière.' },
+  { name: 'CITÉ BLEUE — Le Crépuscule',  bgIndex: 0, ballColors: PC, fallbackTop: '#03040f', fallbackBottom: '#080c22', accent: 'rgba(40,255,100,0.50)', floorGlow: '#39ff14',   hudColor: '#c0ffd8', description: 'Les ombres s\'allongent sur les vitres.' },
+  { name: 'CITÉ BLEUE — La Nuit',        bgIndex: 0, ballColors: PD, fallbackTop: '#03040f', fallbackBottom: '#080c22', accent: 'rgba(0,200,255,0.55)', floorGlow: '#00ccff',   hudColor: '#c0e8ff', description: 'Les enseignes clignotent dans le noir.' },
+  { name: 'CITÉ BLEUE — L\'Orage',       bgIndex: 0, ballColors: PE, fallbackTop: '#03040f', fallbackBottom: '#080c22', accent: 'rgba(200,80,255,0.55)', floorGlow: '#cc66ff',   hudColor: '#e8c0ff', description: 'La pluie frappe les pavés humides.' },
+  { name: 'CITÉ BLEUE — La Fête',        bgIndex: 0, ballColors: PF, fallbackTop: '#03040f', fallbackBottom: '#080c22', accent: 'rgba(255,200,0,0.60)', floorGlow: '#ffcc00',   hudColor: '#ffe8c0', description: 'Les lasers percent la brume.' },
 
   // ─── Bloc 2 : niveaux 13-18, bgIndex 1 (Magma) ───
   { name: 'CŒUR DE MAGMA — Les Entrailles', bgIndex: 1, ballColors: PB, fallbackTop: '#0f0303', fallbackBottom: '#1c0808', accent: 'rgba(255,100,40,0.40)', floorGlow: '#ff6600',   hudColor: '#ffd0c0', description: 'La roche fond sous la pression.' },

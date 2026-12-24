@@ -24,7 +24,7 @@
 
 - **36 thèmes uniques** par niveau, répartis en blocs de 6
 - **Bloc 0** (niv. 1-6) : fonds gradient pur (pas de bitmap)
-- **Blocs bitmap** (niv. 7+) : 5 images de fond cyclant tous les 6 niveaux (Cité Néon, Magma, Jungle, Cristal, Nébuleuse)
+- **Blocs bitmap** (niv. 7+) : 5 images de fond cyclant tous les 6 niveaux (Cité Bleue, Magma, Jungle, Cristal, Nébuleuse)
 - Chaque niveau a son propre nom, palette de couleurs, accent lumineux, description
 - Étoiles scintillantes procédurales et particules ambiantes
 
