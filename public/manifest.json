@@ -2,15 +2,21 @@
   "id": "/pang_genesis/",
   "name": "Pang Genèse",
   "short_name": "Pang Genèse",
-  "description": "Pang Genèse : charge shot, balles à tête chercheuse, 5 thèmes visuels rétro, système de combos et milestones.",
+  "description": "Pang Genèse : tir chargé, balles à tête chercheuse, 36 thèmes, 5 fonds bitmap rétro, système de combos et paliers.",
   "start_url": "/pang_genesis/",
   "scope": "/pang_genesis/",
   "display": "standalone",
-  "display_override": ["standalone", "minimal-ui"],
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
   "orientation": "landscape",
   "background_color": "#0a0a2e",
   "theme_color": "#0a0a2e",
-  "categories": ["games", "arcade"],
+  "categories": [
+    "games",
+    "arcade"
+  ],
   "lang": "fr",
   "prefer_related_applications": false,
   "icons": [
@@ -33,7 +39,7 @@
       "sizes": "1200x630",
       "type": "image/png",
       "form_factor": "wide",
-      "label": "Pang Genèse - Gameplay"
+      "label": "Pang Genèse : jeu"
     }
   ]
 }
