@@ -4,7 +4,7 @@
 
 ```
 ├── public/                    # Copié tel quel dans dist/
-│   ├── manifest.json          # PWA manifest (standalone, landscape)
+│   ├── manifest.webmanifest          # PWA manifest (standalone, landscape)
 │   ├── sw.js                  # Service worker (cache offline)
 │   ├── icon-192.png           # Icône PWA 192x192
 │   ├── icon-512.png           # Icône PWA 512x512

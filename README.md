@@ -48,7 +48,7 @@ npm run build    # build single-file HTML + PWA assets
 npm run preview  # prévisualiser le build
 ```
 
-Build produit `dist/` avec `index.html` (inlined JS/CSS), `manifest.json`, `sw.js`, icônes PWA, et `images/`.
+Build produit `dist/` avec `index.html` (inlined JS/CSS), `manifest.webmanifest`, `sw.js`, icônes PWA, et `images/`.
 
 ## Structure
 

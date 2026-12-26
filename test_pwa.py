@@ -16,7 +16,7 @@ t = threading.Thread(target=httpd.serve_forever, daemon=True)
 t.start()
 time.sleep(2)
 
-files = ['/', '/index.html', '/manifest.json', '/sw.js', '/icon-192.png', '/icon-512.png']
+files = ['/', '/index.html', '/manifest.webmanifest', '/sw.js', '/icon-192.png', '/icon-512.png']
 for f in files:
     try:
         r = urllib.request.urlopen(f'http://localhost:{port}{f}')
@@ -28,7 +28,7 @@ for f in files:
         print(f'GET {f} -> FAIL: {e}')
 
 # Validate manifest
-r = urllib.request.urlopen(f'http://localhost:{port}/manifest.json')
+r = urllib.request.urlopen(f'http://localhost:{port}/manifest.webmanifest')
 manifest = json.loads(r.read())
 print(f'\nManifest:')
 print(f'  display: {manifest.get("display")}')

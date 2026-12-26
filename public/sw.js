@@ -1,9 +1,10 @@
-const CACHE_NAME = 'pang-genesis-v4';
+const CACHE_NAME = 'pang_genesis-v5';
 const STATIC_ASSETS = [
   'index.html',
-  'manifest.json',
+  'manifest.webmanifest',
   'icon-192.png',
   'icon-512.png',
+  'icon-512-maskable.png',
   'favicon-CN3bKwYv.webp',
   'og-image.png',
   'images/bg_level1.webp',
