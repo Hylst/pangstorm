@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pang_genesis-v5';
+const CACHE_NAME = 'pang_genesis-v6';
 const STATIC_ASSETS = [
   'index.html',
   'manifest.webmanifest',

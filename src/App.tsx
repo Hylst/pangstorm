@@ -169,6 +169,7 @@ export default function App() {
           }}
         >
           PANG GENÈSE <span style={{ color: 'rgba(120,140,200,0.6)', fontWeight: 'normal' }}>· Hylst</span>
+          <span style={{ display: 'block', fontFamily: 'system-ui, sans-serif', fontSize: 10, fontWeight: 'normal', letterSpacing: 0, color: 'rgba(170,200,255,0.8)' }}>Graphismes générés par IA</span>
         </span>
 
         <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 12 }}>
@@ -245,7 +246,7 @@ export default function App() {
             <div style={{ padding: 24, display: 'flex', flexDirection: 'column', gap: 14, fontSize: 14, lineHeight: 1.6, color: '#c0d8ff', fontFamily: 'system-ui, sans-serif' }}>
               <h3 style={{ fontFamily: '"Courier New", monospace', fontWeight: 'bold', color: '#88aaff', fontSize: 20, margin: 0 }}>Comment ce jeu a été fait</h3>
               <p><strong style={{ color: '#fff' }}>Stack :</strong> React 19, TypeScript 5.9, Vite 7, compilé en un seul fichier HTML, aucune dépendance chargée depuis l'extérieur.</p>
-              <p><strong style={{ color: '#fff' }}>Graphismes :</strong> tout est dessiné en Canvas 2D à chaque image (balles, harpon, décor par thème), aucun sprite ni image externe.</p>
+              <p><strong style={{ color: '#fff' }}>Graphismes :</strong> tout est dessiné en Canvas 2D à chaque image (balles, harpon, décor par thème), aucun sprite ni image externe. Graphismes générés par IA.</p>
               <p><strong style={{ color: '#fff' }}>Musique &amp; sons :</strong> synthétisés en direct avec l'API Web Audio, aucun fichier audio chargé.</p>
               <p><strong style={{ color: '#fff' }}>Interactions :</strong> clavier, souris ou tactile pour se déplacer et tirer le harpon ; maintenir le tir charge un coup plus large et plus puissant.</p>
               <p><strong style={{ color: '#fff' }}>Architecture :</strong> logique de jeu et rendu répartis en modules dédiés (mise à jour, rendu du décor, des entités, du HUD, des overlays), une seule boucle qui les orchestre à chaque image.</p>
@@ -315,9 +316,9 @@ export default function App() {
         {/* Mode classique : boutons du bas */}
         {hasTouch && isClassic && !menuOpen && (
           <div style={{ position: 'absolute', bottom: 14, left: 0, right: 0, display: 'flex', justifyContent: 'space-between', padding: '0 20px', zIndex: 11 }}>
-            <button style={btnStyle} onPointerDown={(e) => { e.preventDefault(); handleTouchZone('move', e); }} onPointerUp={(e) => handleTouchZoneEnd('move', e)} onPointerLeave={(e) => handleTouchZoneEnd('move', e)}>◀</button>
-            <button style={{ ...btnStyle, width: 112, height: 112, fontSize: 24 }} onPointerDown={(e) => { e.preventDefault(); handleTouchZone('fire', e); }} onPointerLeave={(e) => handleTouchZoneEnd('fire', e)} onPointerUp={(e) => handleTouchZoneEnd('fire', e)}>🔥</button>
-            <button style={btnStyle} onPointerDown={(e) => { e.preventDefault(); handleTouchZone('move', e); }} onPointerUp={(e) => handleTouchZoneEnd('move', e)} onPointerLeave={(e) => handleTouchZoneEnd('move', e)}>▶</button>
+            <button aria-label="Aller à gauche" style={btnStyle} onPointerDown={(e) => { e.preventDefault(); handleTouchZone('move', e); }} onPointerUp={(e) => handleTouchZoneEnd('move', e)} onPointerLeave={(e) => handleTouchZoneEnd('move', e)}>◀</button>
+            <button aria-label="Tirer" style={{ ...btnStyle, width: 112, height: 112, fontSize: 24 }} onPointerDown={(e) => { e.preventDefault(); handleTouchZone('fire', e); }} onPointerLeave={(e) => handleTouchZoneEnd('fire', e)} onPointerUp={(e) => handleTouchZoneEnd('fire', e)}>🔥</button>
+            <button aria-label="Aller à droite" style={btnStyle} onPointerDown={(e) => { e.preventDefault(); handleTouchZone('move', e); }} onPointerUp={(e) => handleTouchZoneEnd('move', e)} onPointerLeave={(e) => handleTouchZoneEnd('move', e)}>▶</button>
           </div>
         )}
 
@@ -458,9 +459,9 @@ export default function App() {
         {/* Boutons coin pause/info (tactile seulement) */}
         {hasTouch && (
           <div className="touch-corner-btns" style={{ position: 'absolute', top: 0, left: 0, right: 0, zIndex: 20, pointerEvents: 'none' }}>
-            <button className="touch-corner-btn" onPointerDown={handleTouchPause}
+            <button className="touch-corner-btn" aria-label="Mettre en pause" onPointerDown={handleTouchPause}
               style={{ position: 'absolute', top: 4, left: 4, width: 36, height: 36, borderRadius: 8, background: 'rgba(40,60,120,0.5)', border: '1px solid rgba(80,120,200,0.5)', color: '#aaccff', fontSize: 16, cursor: 'pointer', pointerEvents: 'auto', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>⏸</button>
-            <button className="touch-corner-btn" onPointerDown={handleTouchInfo}
+            <button className="touch-corner-btn" aria-label="Comment ce jeu a été fait" onPointerDown={handleTouchInfo}
               style={{ position: 'absolute', top: 4, right: 4, width: 36, height: 36, borderRadius: 8, background: 'rgba(40,60,120,0.5)', border: '1px solid rgba(80,120,200,0.5)', color: '#aaccff', fontSize: 16, cursor: 'pointer', pointerEvents: 'auto', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>ℹ          </button>
           </div>
         )}
